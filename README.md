@@ -30,4 +30,4 @@ test_logout_from_account - выход из аккаунта
 ### [Конструктор](tests/test_constructor.py)  
 test_switch_to_buns_section - переход к разделу «Булки»  
 test_switch_to_sauces_section - переход к разделу «Соусы»  
-test_switch_to_fillings_section - переход к разделу «Начинки»# Sprint_5
+test_switch_to_fillings_section - переход к разделу «Начинки»
